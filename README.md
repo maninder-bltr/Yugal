@@ -59,12 +59,20 @@ Free Tier: Basic registration, self-Kundali view, 1 suggestion per week
 Premium Tier: Unlimited Kundali generation, 2–3 daily suggestions, full match reports, chat access
 Super Premium Tier: Advanced analytics (lifetime Dasha predictions), ad-free, profile boosts
 
-->Payment-Integration
+-> Payment-Integration
+
 -> Enhanced Matchmaking
+
 -> Deeper cultural and interest-based filters (religion, caste, hobbies)
+
 -> AI-powered recommendations combining astrology + personality alignment
+
 -> Profile boosting for higher visibility
+
 -> Smart recommendations based on interaction history
+
 -> Admin Dashboard
+
 -> User management and moderation tools
+
 -> Analytics for matches, activity, and subscription trends
